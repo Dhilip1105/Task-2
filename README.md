@@ -202,7 +202,7 @@ Jenkins manages source code checkout, image building, testing, container replace
 ![ShopKart](screenshots/homepage.png)
 
 ### 2. Automated Test Results
-![Automated Tests](screenshots/automated-tests.png)
+![Automated Tests](screenshots/image.png)
 
 ### 3. Jenkins Pipeline
 ![Jenkins Pipeline](screenshots/jenkins-pipeline.png)
