@@ -1,0 +1,12 @@
+
+node_modules
+.git
+.github
+.env
+.env.*
+README.md
+screenshots
+app.test.js
+Jenkinsfile
+auto-deploy.ps1
+npm-debug.log
