@@ -195,29 +195,26 @@ Jenkins manages source code checkout, image building, testing, container replace
 | Multiple ShopKart containers          | Allowed Jenkins to manage a single named container     |
 | Manual deployment                     | Configured automatic SCM polling and deployment stages |
 
+
 ## Screenshots
 
 ### 1. ShopKart Application
-
-
+![ShopKart](screenshots/homepage.png)
 
 ### 2. Automated Test Results
-
-
+![Automated Tests](screenshots/automated-tests.png)
 
 ### 3. Jenkins Pipeline
-
-
+![Jenkins Pipeline](screenshots/jenkins-pipeline.png)
 
 ### 4. Successful Console Output
-
-
+![Console Output](screenshots/console-output.png)
 
 ### 5. Docker Container
-
-
+![Docker Container](screenshots/docker-container.png)
 
 ### 6. Automatic Deployment
+![Automatic Deployment](screenshots/auto-deployment.png)
 
 
 
